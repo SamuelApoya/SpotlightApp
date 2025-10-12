@@ -1,6 +1,6 @@
 // Provides a global auth context to track the currently logged-in user
 import React, { createContext, useContext, useEffect, useState } from 'react';
-import { onAuthStateChanged } from 'firebase/Auth';
+import { onAuthStateChanged } from 'firebase/auth'; // fixed: lowercase 'auth'
 import auth from '../services/Auth';
 
 // Create the context
